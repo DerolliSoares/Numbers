@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Numbers</title>
+
+    <link rel="stylesheet" href="styles.css/index.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto+Flex:opsz,wght@8..144,100..1000&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Sora:wght@100..800&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <main>
+        <div class="container">
+            <div class="logo">
+                <img src="assets/icons/logo.svg" alt="logo">
+                <span>Numbers</span>
+            </div>
+    
+            <div class="sorteador">
+                <section class="content">
+                    <span>Online - gratuito</span>
+    
+                    <h1>Sorteador de números</h1>
+    
+                    <div class="talk-container">
+                        
+                        <div class="talk">
+                            <img src="assets/icons/talk.svg" alt="talk">
+        
+                            <div class="text">
+                                <h3>Como funciona o sorteador de números?</h3>
+        
+                                <p>O sorteador utiliza um algoritmo de geração aleatória para criar números dentro do intervalo especificado pelo usuário.</p>
+                            </div>
+                        </div>
+        
+                        <div class="talk">
+                            <img src="assets/icons/talk.svg" alt="talk">
+        
+                            <div class="text">
+                                <h3>Posso escolher o intervalo dos números?</h3>
+        
+                                <p>Sim, você pode definir os valores mínimo e máximo para o intervalo dos números sorteados.</p>
+                            </div>
+                        </div>
+                    </div>
+    
+                </section>
+    
+                <section class="content-form">
+                    <span>Quero sortear:</span>
+
+                    <p>
+                        defina o intervalo e a quantidade de números, clique em "Sortear" e veja os resultados na tela. É rápido e fácil!
+                    </p>
+
+                    <form method="post" enctype="multipart/form-data" class="main-width">
+                        <fieldset>
+
+                            <div class="quantity-container gradient">
+
+                                <label for="quantity">números</label>
+                                
+                                <div class="input-wrapper">
+                                    <input 
+                                    type="text"
+                                    id="quantity"
+                                    name="quantity">
+                                </div>
+
+                            </div>
+
+                            <div class="from-container gradient">
+
+                                <label for="from">de</label>
+                                
+                                <div class="input-wrapper">
+                                    <input 
+                                    type="text"
+                                    id="from"
+                                    name="from">
+                                </div>
+
+                            </div>
+
+                            <div class="to-container gradient">
+
+                                <label for="to">até</label>
+                                
+                                <div class="input-wrapper">
+                                    <input 
+                                    type="text"
+                                    id="to"
+                                    name="to">
+                                </div>
+
+                            </div>
+
+                        </fieldset>
+
+                        <div class="checkbox">             
+                                    
+                            <div class="switch-container">
+                                <input 
+                                type="checkbox"
+                                class="switch">
+                            </div>
+    
+                            <label class="label">Não repetir número</label> 
+                        </div>    
+    
+                        <div class="sortear">
+                            <button type="button">
+                                Sortear
+    
+                                <img src="assets/icons/arrow.svg" alt="">
+                            </button>
+                        </div>
+                    </form>
+                </section>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

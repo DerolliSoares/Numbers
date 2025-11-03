@@ -1,0 +1,45 @@
+.content {
+    width: 31.75rem;
+
+    & img {
+        width: 1.25rem;
+    }
+
+    & span {
+        font: var(--overline);
+        text-transform: uppercase;
+        color: white;
+    }
+
+    & h1 {
+        font: var(--display-lg);
+        color: var(--content-primary);
+        letter-spacing: -4px;
+
+        margin-top: .75rem;
+        margin-bottom: 2.375rem;
+        text-transform: uppercase;
+    }
+
+    & h3 {
+        font: var(--p-md);
+        color: var(--content-brand);
+    }
+
+    & p {
+        font: var(--p-sm);
+        color: var(--content-secondary);
+    }
+
+    & .talk-container {
+        display: grid;
+        gap: 2.25rem;
+        width: 24.125rem;
+    }
+
+    & .talk {
+        display: flex;
+        align-items: start;
+        gap: .5rem;
+    }
+}
