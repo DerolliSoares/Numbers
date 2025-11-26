@@ -50,7 +50,26 @@
             transition: background-color 200ms ease-in-out;
         }
 
-        & div {
+        & .input-container {
+
+            & .input-wrapper {
+                position: relative;
+
+                & .caret {
+                    position: absolute;
+    
+                    width: 1.5px;
+                    height: 1.8rem;
+                    top: 50%;
+    
+                    transform: translateY(-50%);
+                    pointer-events: none;
+                    
+                    background: var(--content-primary);
+                    opacity: 0;  
+                }
+            }
+
 
             &:hover, &:focus-within {
                 & input {
@@ -63,6 +82,14 @@
 
                 & label {
                     color: var(--background-brand);
+                }
+
+            }
+            
+            &:focus-within {  
+
+                & .caret {
+                     animation: pisca 1.5s infinite;
                 }
             }
         }
@@ -84,23 +111,6 @@
             background: var(--gradient-border);
             transition: opacity 200ms ease-in-out;
             opacity: 0;
-        }
-
-        & .input-wrapper::before {
-            position: absolute;
-            content: "";
-
-            width: 2px;
-            height: 1.8rem;
-
-            transform: translateX(2.7rem) translateY(13px);
-            
-            background: var(--content-primary);
-            opacity: 0;  
-        }
-
-        & .input-wrapper:has(input:focus)::before {
-            animation: pisca 1s steps(2, start) infinite;
         }
 
         & label {
@@ -233,8 +243,13 @@
 }
 
 @keyframes pisca {
-  0%, 50% { opacity: 1; }
-  50.1%, 100% { opacity: 0; }
+    50% { 
+        opacity: 1; 
+    }
+
+    70% { 
+        opacity: 0; 
+    }
 }
 
 @keyframes button {

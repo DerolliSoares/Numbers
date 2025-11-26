@@ -52,17 +52,17 @@
     
                 </section>
     
-                <section class="content-form">
+                <section class="content-form" id="form-section">
                     <span>Quero sortear:</span>
 
                     <p>
                         defina o intervalo e a quantidade de números, clique em "Sortear" e veja os resultados na tela. É rápido e fácil!
                     </p>
 
-                    <form method="post" enctype="multipart/form-data" class="main-width">
+                    <form method="post" enctype="multipart/form-data">
                         <fieldset>
 
-                            <div class="quantity-container gradient">
+                            <div class="quantity-container gradient input-container">
 
                                 <label for="quantity">números</label>
                                 
@@ -70,12 +70,18 @@
                                     <input 
                                     type="text"
                                     id="quantity"
-                                    name="quantity">
+                                    name="quantity"
+                                    autocomplete="off"
+                                    autocorrect="off"
+                                    autocapitalize="off"
+                                    spellcheck="false">
+
+                                    <span class="caret"></span>
                                 </div>
 
                             </div>
 
-                            <div class="from-container gradient">
+                            <div class="from-container gradient input-container">
 
                                 <label for="from">de</label>
                                 
@@ -83,12 +89,18 @@
                                     <input 
                                     type="text"
                                     id="from"
-                                    name="from">
+                                    name="from"
+                                    autocomplete="off"
+                                    autocorrect="off"
+                                    autocapitalize="off"
+                                    spellcheck="false">
+
+                                    <span class="caret"></span>
                                 </div>
 
                             </div>
 
-                            <div class="to-container gradient">
+                            <div class="to-container gradient input-container">
 
                                 <label for="to">até</label>
                                 
@@ -96,7 +108,13 @@
                                     <input 
                                     type="text"
                                     id="to"
-                                    name="to">
+                                    name="to"
+                                    autocomplete="off"
+                                    autocorrect="off"
+                                    autocapitalize="off"
+                                    spellcheck="false">
+
+                                    <span class="caret"></span>
                                 </div>
 
                             </div>
@@ -108,14 +126,15 @@
                             <div class="switch-container">
                                 <input 
                                 type="checkbox"
-                                class="switch">
+                                class="switch"
+                                id="noRepeat">
                             </div>
     
                             <label class="label">Não repetir número</label> 
                         </div>    
     
                         <div class="sortear">
-                            <button type="button">
+                            <button onclick="iniciarSorteio()" type="button">
                                 Sortear
     
                                 <img src="assets/icons/arrow.svg" alt="">
@@ -123,8 +142,28 @@
                         </div>
                     </form>
                 </section>
+
+                <div class="result" id="result">
+                    <div class="result-title">
+                        RESULTADO DO SORTEIO
+                    </div>
+    
+                    <div class="result-subtitle" id="result-subtitle">
+                        1° RESULTADO
+                    </div>
+    
+                    <div class="numbers-container" id="numbers-container"></div>
+                
+                    <button class="sortear-novamente" onclick="sortearNovamente()">
+                        SORTEAR NOVAMENTE
+
+                        <img src="assets/icons/repeat.svg" alt="">
+                    </button>
+                </div>
             </div>
+
         </div>
     </main>
+    <script src="scripts.js"></script>
 </body>
 </html>
