@@ -71,7 +71,6 @@ body {
     background-image: url(../assets/background/background.svg);
     
     overflow-x: hidden;
-
     position: relative;
 
     &::before {
@@ -89,6 +88,11 @@ body {
             rgba(0, 0, 0, 0) 100%
         );
     }
+}
+
+.container {
+    width: 85.375rem;
+    margin-inline: auto;
 }
 
 .logo {
@@ -111,11 +115,6 @@ body {
     }
 }
 
-.container {
-    width: 85.375rem;
-    margin-inline: auto;
-}
-
 .sorteador {
     display: flex;
 
@@ -123,7 +122,6 @@ body {
     margin-inline: auto;
     margin-top: 5.625rem;
 }
-
 
 @media (width < 60em) {
     .logo {

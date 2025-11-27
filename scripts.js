@@ -18,12 +18,10 @@ inputWrappers.forEach(wrapper => {
     atualizarCaret(input, caret);
   });
 
-  // mover caret ao usar setas ← →
   input.addEventListener("keydown", (e) => {
     setTimeout(() => atualizarCaret(input, caret), 0);
   });
 
-  // quando soltar tecla, atualiza caret
   input.addEventListener("keyup", () => atualizarCaret(input, caret));
 
   atualizarCaret(input, caret);
