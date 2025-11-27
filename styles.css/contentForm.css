@@ -195,7 +195,7 @@
 
             border-radius: 8px;
 
-            transform: translateX(-1.5px) translateY(-56.5px);
+            transform: translateX(-1.5px) translateY(-56px);
             z-index: -1;
 
             background: var(--gradient-border);
@@ -237,6 +237,28 @@
 
             & button {
                 animation: button 2s;
+            }
+        }
+    }
+}
+
+@media (width < 60em) {
+    .content-form {
+        width: 19.9375rem;
+
+        & p {
+            font: var(--p-md);
+            color: var(--content-tertiary);
+        }
+
+        & .sortear {
+            
+            &::after {
+                transform: translateX(-1.5px) translateY(-56.5px);
+            }
+
+            & button {
+                width: 19.8rem;
             }
         }
     }

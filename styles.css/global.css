@@ -95,7 +95,8 @@ body {
     display: flex;
     align-items: center;
     gap: 11px;
-
+    
+    width: fit-content;
     margin-top: 4.75rem;
     margin-left: 7.5rem;
 
@@ -121,4 +122,25 @@ body {
     width: 68.625rem;
     margin-inline: auto;
     margin-top: 5.625rem;
+}
+
+
+@media (width < 60em) {
+    .logo {
+        margin-top: 2.75rem;
+        margin-left: 0;
+        margin-inline: auto;
+    }
+
+    .container {
+        width: 24.375rem;
+    }
+
+    .sorteador {
+        width: 19.9375rem;
+        margin-top: 2.875rem;
+
+        display: grid;
+        gap: 2.625rem;
+    }
 }

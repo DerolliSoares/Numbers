@@ -150,6 +150,32 @@
     }
 }
 
+@media (width < 60em) {
+    .result {
+        width: 19.9375rem;
+
+        &.margin {
+            margin-bottom: 0;
+
+            & .sortear-novamente {
+                &::after {
+                    transform: translateX(-0.9px) translateY(-0.5px);
+                }
+            }
+        }
+        
+        & .sortear-novamente {
+            width: 19.8rem;
+
+            &::after {
+                width:20rem;
+
+                transform: translateX(-0.8px) translateY(-0.4px);
+            }
+        }
+    }
+}
+
 @keyframes buttonRepeat {
     to {
         rotate: 360deg;
